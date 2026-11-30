@@ -5,23 +5,23 @@ class BpmnToCode < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.0.1/bpmn-to-code-7.0.1-darwin-arm64.zip"
-      sha256 "62cb78bd57c0a02b7615cbda47a010b36d097f6db11feaee585565ef29cd0399"
+      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.1.0/bpmn-to-code-7.1.0-darwin-arm64.zip"
+      sha256 "135bd564f9014066dcbe0ab621ac8a85ebecc130efb40f0626ff30b29a890920"
     end
     on_intel do
-      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.0.1/bpmn-to-code-7.0.1-darwin-x64.zip"
-      sha256 "7a09c7d581b91e3245f86fbd791e52cda44e835820519a5593264c0937bb5a73"
+      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.1.0/bpmn-to-code-7.1.0-darwin-x64.zip"
+      sha256 "a0a144e458bb2b90a4f6d190c8da6048ba55f15f2dc771e16982246085ae8ea4"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.0.1/bpmn-to-code-7.0.1-linux-arm64.zip"
-      sha256 "b3175a24854e397f743f083e9361ae9d99899e603379c986c06ac85ab0f3b478"
+      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.1.0/bpmn-to-code-7.1.0-linux-arm64.zip"
+      sha256 "ca0e0f1919c2b55569aeb9ecb68bb6bcf72efc70ed5c7a6b422826f7964ed73f"
     end
     on_intel do
-      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.0.1/bpmn-to-code-7.0.1-linux-x64.zip"
-      sha256 "1019c64fd0f42ca7db9919dbbc686dc1788236ac244ce9897f552fef79722b7f"
+      url "https://github.com/Miragon/bpmn-to-code/releases/download/v7.1.0/bpmn-to-code-7.1.0-linux-x64.zip"
+      sha256 "adc8408236293cedf6a21e21776cb71ab88fb677728789231c5127d5615b61f0"
     end
   end
 

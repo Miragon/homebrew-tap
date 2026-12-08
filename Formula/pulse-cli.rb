@@ -5,23 +5,23 @@ class PulseCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Miragon/pulse/releases/download/v0.36.0/pulse-cli-macos-arm64.tar.xz"
-      sha256 "5b46272c09957627fd14fe92b2339e548bf9da46f964b0d7cffeaae5d64287cb"
+      url "https://github.com/Miragon/pulse/releases/download/v0.36.1/pulse-cli-macos-arm64.tar.xz"
+      sha256 "b6f7c5c92cd232f7f62af200c4364a129aad60612a7c2497ceec5c1d18a5f6d4"
     end
     on_intel do
-      url "https://github.com/Miragon/pulse/releases/download/v0.36.0/pulse-cli-macos-x64.tar.xz"
-      sha256 "db334f5da001c4e54ba869da85bdd795fdc42fd7cd4a00e1f606eda27f3e771d"
+      url "https://github.com/Miragon/pulse/releases/download/v0.36.1/pulse-cli-macos-x64.tar.xz"
+      sha256 "bc9e4876e15118431d0bb97a6b407d3f7bef49d7152c4c0d0bfceb05e8dd3139"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Miragon/pulse/releases/download/v0.36.0/pulse-cli-linux-arm64.tar.xz"
-      sha256 "f26666ddf44ab95ffd741f2974a3a6f8bca7392b071afa12342bdbb11f5ffbdf"
+      url "https://github.com/Miragon/pulse/releases/download/v0.36.1/pulse-cli-linux-arm64.tar.xz"
+      sha256 "9546e457a3d65f044b5209fdae9d549961ae3cad456a19980fed075f5c33ff1d"
     end
     on_intel do
-      url "https://github.com/Miragon/pulse/releases/download/v0.36.0/pulse-cli-linux-x64.tar.xz"
-      sha256 "0cddfac192ec93b7191ab8faf8c2013921b01e481cb69e1b482963cbf7f38924"
+      url "https://github.com/Miragon/pulse/releases/download/v0.36.1/pulse-cli-linux-x64.tar.xz"
+      sha256 "3de26db0404314c9a8cecd139ff37a0fc4040c2b1813a86f5adc5fe14d40ea80"
     end
   end
 

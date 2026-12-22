@@ -1,8 +1,8 @@
 cask "miragon-bpmn-modeler" do
-  version "1.30.0"
-  sha256 "32b5a7ef8348bad027f91d1b8ec4df83ba800e6bd307b1f904a84dd9bd1aba3d"
+  version "1.32.0"
+  sha256 "503b591645ce7455471818afda53c9719c88ab44fbf67c05a9e59b29da1c468c"
 
-  url "https://github.com/Miragon/bpmn-modeler/releases/download/vscode-v1.30.0/Miragon.BPMN.Modeler-1.30.0-arm64.dmg"
+  url "https://github.com/Miragon/bpmn-modeler/releases/download/vscode-v1.32.0/Miragon.BPMN.Modeler-1.32.0-arm64.dmg"
   name "Miragon BPMN Modeler"
   desc "Standalone BPMN/DMN process modeler"
   homepage "https://github.com/Miragon/bpmn-modeler"

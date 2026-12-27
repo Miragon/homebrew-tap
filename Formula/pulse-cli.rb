@@ -1,8 +1,8 @@
 class PulseCli < Formula
   desc "AI-first CLI for the Camunda 7 REST API (Operaton, CIB seven, Camunda 7)"
   homepage "https://miragon.github.io/pulse/cli/"
-  url "https://github.com/Miragon/pulse/releases/download/v0.46.2/pulse-cli-macos-arm64.tar.xz"
-  sha256 "bda93d82ee63cade95e7737f9788312b0cd3b61d8868178bdbe0dd095a58c9df"
+  url "https://github.com/Miragon/pulse/releases/download/v0.47.0/pulse-cli-macos-arm64.tar.xz"
+  sha256 "d72adcc0dca0747fa15c4799b6b9bd72d40b9f2433a809b62134c96f54af58c0"
   license "MIT"
 
   on_macos do
@@ -11,12 +11,12 @@ class PulseCli < Formula
 
   on_linux do
     on_arm do
-      url "https://github.com/Miragon/pulse/releases/download/v0.46.2/pulse-cli-linux-arm64.tar.xz"
-      sha256 "f0842ce4c9b6c5fd16730b84c6c4275a069fb78707cfbba67e3253cb5ea47df2"
+      url "https://github.com/Miragon/pulse/releases/download/v0.47.0/pulse-cli-linux-arm64.tar.xz"
+      sha256 "7a4bbd6633e4c8d522b87c99458d1ee359bf454529ff1cec6f194d41bb111603"
     end
     on_intel do
-      url "https://github.com/Miragon/pulse/releases/download/v0.46.2/pulse-cli-linux-x64.tar.xz"
-      sha256 "4f89e4260f00165de261e5c3ae3eb90408543401122a74e6bb5bb24f14d612e8"
+      url "https://github.com/Miragon/pulse/releases/download/v0.47.0/pulse-cli-linux-x64.tar.xz"
+      sha256 "7ab3e3f88c2103f5dc428585cb08e2ca51d26c845d9927861f42bd6f396336f9"
     end
   end
 

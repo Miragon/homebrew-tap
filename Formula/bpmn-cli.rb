@@ -1,8 +1,8 @@
 class BpmnCli < Formula
   desc "AI-friendly CLI for editing BPMN 2.0 models semantically"
   homepage "https://github.com/Miragon/bpmn-cli"
-  url "https://registry.npmjs.org/@miragon/bpmn-cli/-/bpmn-cli-0.11.0.tgz"
-  sha256 "437fd5e40d6bc4e461cb696d97115b0482eec9b841b655eba3f9f8785f9f3aab"
+  url "https://registry.npmjs.org/@miragon/bpmn-cli/-/bpmn-cli-0.11.1.tgz"
+  sha256 "54f48fdf32506a4764e67c28ff6efb41f601f9a0efb12224463ad15087375cdc"
   license "MIT"
 
   depends_on "node"
